@@ -24,3 +24,7 @@ AI customer support agent built with LangChain and Google Gemini 2.5 Flash. Comb
 `Python` `LangChain` `Google Gemini` `ChromaDB` `FastAPI` `RAG`
 
 ---
+
+### [Image Classification with PyTorch](https://github.com/EleonoraCometa/Image-Classification-Pytorch)
+Progressive exploration of image classification techniques: CNN training on MNIST, AlexNet/ResNet on CIFAR-10, data augmentation strategies, and transfer learning with ResNet-50 on a custom dataset.  
+`Python` `PyTorch` `CNN` `ResNet` `Transfer Learning` `Scikit-learn`
